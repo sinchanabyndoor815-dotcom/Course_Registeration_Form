@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Form</title>
+  </head>
+
+  <body>
+    <h2>Course Registration Form</h2>
+    <form action="" autocapitalize="on" autocomplete="on" autocorrect="on">
+      <fieldset>
+        <legend>Personal Details</legend>
+        <table>
+          <tr>
+            <td><label for="fname">First Name</label></td>
+            <td>
+              <input
+                type="text"
+                name="fname"
+                id="fname"
+                required
+                placeholder="Ex: Sinchana"
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="lname">Surname</label></td>
+            <td>
+              <input
+                name="lname"
+                id="lname"
+                type="text"
+                required
+                placeholder="Ex: K"
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="mobile">Mobile Number</label></td>
+            <td>
+              <input
+                type="tel"
+                name="mobile"
+                id="mobile"
+                placeholder="Ex: 9642358120"
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="email">Email</label></td>
+            <td>
+              <input
+                type="email"
+                name="email"
+                id="email"
+                required
+                placeholder="Ex: sinchana@gmail.com"
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="password">Password</label></td>
+            <td>
+              <input
+                type="password"
+                name="password"
+                id="password"
+                required
+                placeholder="Min 8 Characters"
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="conpassword">Confirm Password</label></td>
+            <td>
+              <input
+                type="password"
+                name="conpassword"
+                id="conpassword"
+                required
+                placeholder="Retype Password"
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label>DOB</label></td>
+            <td><input type="date" required /></td>
+          </tr>
+
+          <tr>
+            <td><label for="age">Age</label></td>
+            <td>
+              <input
+                type="number"
+                name="age"
+                id="age"
+                required
+                placeholder="Ex: 18"
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label>Gender</label></td>
+            <td>
+              <input type="radio" name="gender" value="Male" />
+              <label for="">Male</label>
+              <input type="radio" name="gender" value="Female" />
+              <label for="">Female</label>
+              <input type="radio" name="gender" value="Others" />
+              <label for="">Others</label>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="country" id="country">Select Country</label></td>
+            <td>
+              <select name="country">
+                <option value="India">India</option>
+                <option value="USA">USA</option>
+                <option value="China">China</option>
+                <option value="Germany">Germany</option>
+              </select>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label>Upload Picture</label></td>
+            <td><input type="file" required /></td>
+          </tr>
+        </table>
+      </fieldset>
+    </form>
+
+    <form action="" autocapitalize="on" autocomplete="on" autocorrect="on">
+      <fieldset>
+        <legend>Course Details</legend>
+        <table>
+          <tr>
+            <td><label>Select Course</label></td>
+            <td>
+              <select>
+                <option>Java</option>
+                <option>HTML</option>
+                <option>CSS</option>
+                <option>Python</option>
+              </select>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label>Delivery Mode</label></td>
+            <td>
+              <input type="radio" name="mode" /> Online
+              <input type="radio" name="mode" /> Offline
+            </td>
+          </tr>
+
+          <tr>
+            <td><label>Comments</label></td>
+            <td>
+              <textarea
+                name="comments"
+                placeholder="Enter your comments here..."
+              ></textarea>
+            </td>
+          </tr>
+
+          <tr>
+            <td></td>
+            <td>
+              <input type="submit" value="Submit" />
+              <input type="reset" value="Reset" />
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+    </form>
+  </body>
+</html>
